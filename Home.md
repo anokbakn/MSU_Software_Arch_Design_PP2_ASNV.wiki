@@ -1,0 +1,7 @@
+Welcome to the MSU_Software_Arch_Design_PP2_ASNV wiki!
+
+Customers can initiate the request to access the Trade Net Brokerage system through the desktops and mobile apps. All the requests from the clients are sent to the web server. Then the web server accepts all the requests and redirects the requests to the respective servers. if the customer requests the buy/sell the trades the request is redirected to the trade execution server. When the customer selects the shares to buy or sell it checks the real-time market data with the Tradier API. Checking of the funds which are sufficient for the sale is then checked and response from this is sent to the customer. If the customer requests are to check the bank balance of their accounts the requests are redirected to the account management server. Then the account management server checks the details of the customer through the banking database.Command line banking system also has the command line user interface through which customers can check the balance and transfer the amount to the other accounts.
+
+Trade Net Brokerage system exhibits Model-View-Controller software architecture pattern.The central component of MVC, the model, captures the behavior of the application.The model directly manages the data, logic and rules of the application.A view can be any output representation of information.The third part, the controller, accepts input and converts it to commands for the model or view.
+
+
