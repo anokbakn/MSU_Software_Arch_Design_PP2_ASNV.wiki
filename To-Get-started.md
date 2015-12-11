@@ -7,7 +7,7 @@
 
 3. Then before you use the system put the Kite folder inside the Xampp's htdocs folder or your _**local**_ web server's public_html folder so it can be available as a web app locally.
 
-4. Then inside the kite folder find the db_location.txt file and replace that location with the location of the BAMS7.db file inside your Professional_Practice_1 folder. Please don't add anything but the path to the BAMS7.db file to your db_location.txt file. It should be the path, going from within the Kite folder which is at this point inside the htdocs folder. 
+4. Then inside the kite folder find the db_location.txt file and replace that location with the location of the BAMS7.db file inside your Professional_Practice_1 folder. Please don't add anything but the path to the BAMS7.db file to your db_location.txt file. It should be the path, going from within the Kite folder which is at this point inside the htdocs folder. **This is crucial for the web app to communicate with the database.** (for help please see contact below).
 
 5. Then on your web browser enter:
 http://localhost/kite/Trade_Net/home/index
