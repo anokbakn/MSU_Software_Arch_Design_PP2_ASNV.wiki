@@ -12,12 +12,14 @@
 5. Then on your web browser enter:
 http://localhost/kite/Trade_Net/home/index
 
-6. To start the Professional_Pactice_1:
+6. Make sure that you have the java Virtual Machine installed on your PC.
+
+7. To start the Professional_Pactice_1:
 please keep every single one of these files into the same folder.
 From the command line navigate to that folder and enter:
 java -classpath ".;sqlite-jdbc-3.8.11.2.jar" BankSystem
 
-7. If you have any questions email an499@msstate.edu
+8. If you have any questions email an499@msstate.edu
 
 Thank you.
 
