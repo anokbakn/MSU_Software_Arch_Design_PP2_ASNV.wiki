@@ -26,7 +26,7 @@ Then you can create a new customer, assign account to new customer also. Make su
 
 If you need a customer that already has a brokerage account use username:  ArmandNokbak    and password:   ABCDEFGH124
 
-9. If you have any questions email an499@msstate.edu
+CONTACT: If you have any questions email an499@msstate.edu
 
 Thank you.
 
