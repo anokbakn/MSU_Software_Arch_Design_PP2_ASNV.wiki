@@ -7,19 +7,26 @@
 
 3. Then before you use the system put the Kite folder inside the Xampp's htdocs folder or your _**local**_ web server's public_html folder so it can be available as a web app locally.
 
-4. Then inside the kite folder find the db_location.txt file and replace that location with the location of the BAMS7.db file inside your Professional_Practice_1 folder. Please don't add anything but the path to the BAMS7.db file to your db_location.txt file. It should be the path, going from within the Kite folder which is at this point inside the htdocs folder. **This is crucial for the web app to communicate with the database.** (for help please see contact below).
+4. Then inside the kite folder find the db_location.txt file and replace that location with the location of the BAMS7.db file inside your Professional_Practice_1 folder. Please don't add anything but the path to the BAMS7.db file to your db_location.txt file. It should be the path, going from within the Kite folder which is at this point inside the htdocs folder. **This is crucial for the web app to communicate with the database.** (for help please see contact below). 
 
-5. Then on your web browser enter:
+5. Start the Xampp server.
+
+6. Then on your web browser enter:
 http://localhost/kite/Trade_Net/home/index
 
-6. Make sure that you have the java Virtual Machine installed on your PC.
+7. Make sure that you have the java Virtual Machine installed on your PC.
 
-7. To start the Professional_Pactice_1:
+8. To start the Professional_Pactice_1:
 please keep every single one of these files into the same folder.
 From the command line navigate to that folder and enter:
 java -classpath ".;sqlite-jdbc-3.8.11.2.jar" BankSystem
 
-8. If you have any questions email an499@msstate.edu
+for admin use the username: TrentBoult     and password:    ABCDEFGH124
+Then you can create a new customer, assign account to new customer also. Make sure to remember the customer ssn, which will be required to assign accounts.
+
+If you need a customer that already has a brokerage account use username:  ArmandNokbak    and password:   ABCDEFGH124
+
+9. If you have any questions email an499@msstate.edu
 
 Thank you.
 
