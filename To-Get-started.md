@@ -1,4 +1,4 @@
-Please first download xampp web server from the  zip folder inside the Professional_Practice_2_php folder.
+Please first download xampp web server from https://www.apachefriends.org/download.html
 
 download both the Kite folder and the Professional_Practice_1 folder. Place Professional_Practice_1 in the place of your choosing.
 
