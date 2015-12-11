@@ -10,3 +10,10 @@ then inside the kite folder find the db_location.txt file and replace that locat
 
 Please don't add anything but the path to the BAMS7.db file to your db_location.txt file. It should be the path, going from the Kite folder which is at this point inside the htdocs folder.
 
+To start the Professional_Pactice_1:
+please keep every single one of these files into the same folder.
+From the command line navigate to that folder and enter:
+java -classpath ".;sqlite-jdbc-3.8.11.2.jar" BankSystem
+Thank you.
+
+
